@@ -1,20 +1,36 @@
 # 🚀 API de Usuários com Node.js, MongoDB e Redis
 
+<<<<<<< HEAD
 API REST desenvolvida com Node.js, utilizando MongoDB para persistência de dados e Redis para cache, com foco em performance e boas práticas de desenvolvimento backend.
+=======
+Este projeto é uma API REST desenvolvida com Node.js, utilizando MongoDB para persistência de dados e Redis para cache, com foco em performance e boas práticas de arquitetura.
+>>>>>>> d79191fb2fb40cb25f4a30e9e2085a8b58d1971f
 
 ---
 
 ## 📌 Funcionalidades
 
+<<<<<<< HEAD
 * ✅ Cadastro de usuários
 * ✅ Listagem de usuários
 * 🔍 Busca de usuários
 * ⚡ Cache com Redis para otimização de performance
 
 ---
+=======
+- ✅ Cadastro de usuários
+- ✅ Listagem de usuários
+- ✅ Filtro por nome e idade
+- ⚡ Cache com Redis para otimização de performance
+
+---
+
+## 🛠 Tecnologias utilizadas
+>>>>>>> d79191fb2fb40cb25f4a30e9e2085a8b58d1971f
 
 ## 🛠 Tecnologias utilizadas
 
+<<<<<<< HEAD
 * Node.js
 * Express
 * MongoDB
@@ -37,12 +53,24 @@ src/
 * Controllers → lógica da aplicação
 * Routes → definição de rotas
 * Config → conexão com banco e cache
+=======
+---
+
+## 🧱 Arquitetura
+
+O projeto segue uma estrutura baseada em separação de responsabilidades (MVC simplificado):
+
+- Controllers → lógica da aplicação
+- Routes → definição de rotas
+- Config → conexão com banco e cache
+>>>>>>> d79191fb2fb40cb25f4a30e9e2085a8b58d1971f
 
 ---
 
 ## ⚙️ Como rodar o projeto
 
 ### 1. Clone o repositório
+<<<<<<< HEAD
 
 ```bash
 git clone https://github.com/Samuel-GIT77/api-usuarios-node.git
@@ -169,3 +197,9 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 ## 👨‍💻 Autor
 
 Desenvolvido por **Samuel Santos**
+=======
+
+```bash
+git clone https://github.com/SEU-USUARIO/api-usuarios-node.git
+cd api-usuarios-node
+>>>>>>> d79191fb2fb40cb25f4a30e9e2085a8b58d1971f
